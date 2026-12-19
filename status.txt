@@ -1,0 +1,52 @@
+12:18:19 disk use: free 57814MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+12:28:19 disk use: free 57814MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+12:38:19 disk use: free 57814MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+12:48:34 disk use: free 57814MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+12:58:35 disk use: free 57814MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:08:35 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:18:50 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:28:50 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:38:50 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:48:51 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+13:58:51 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+14:08:51 disk use: free 57813MB; base/.git 1076MB; slots .git 1408MB (packs base 1, old 1=1053MB private 0=0MB; loose 156=0MB); work 1MB; largest other: /home/runner/work/open-math-agents/open-math-agents/noart=4 /home/runner/work/open-math-agents/open-math-agents/backlog=6182 /home/runner/work/open-math-agents/open-math-agents/base=6182 
+14:07:20 budget pace: 0 calls/min, 44 min to reset, slots allowed 16
+14:07:35 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:07:35 review disk: 57813 MB free, checkout budget 44
+14:07:35 budget pace: 0 calls/min, 44 min to reset, slots allowed 16
+14:07:50 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:07:50 review disk: 57813 MB free, checkout budget 44
+14:07:50 budget pace: 0 calls/min, 43 min to reset, slots allowed 16
+14:08:05 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:08:05 review disk: 57813 MB free, checkout budget 44
+14:08:05 budget pace: 0 calls/min, 43 min to reset, slots allowed 16
+14:08:21 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:08:21 review disk: 57813 MB free, checkout budget 44
+14:08:21 budget pace: 0 calls/min, 43 min to reset, slots allowed 16
+14:08:36 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:08:36 review disk: 57813 MB free, checkout budget 44
+14:08:36 budget pace: 0 calls/min, 43 min to reset, slots allowed 16
+14:08:50 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:08:50 review disk: 57813 MB free, checkout budget 44
+14:08:50 budget pace: 0 calls/min, 42 min to reset, slots allowed 16
+14:08:54 refresh: unchanged main confirmed by GitHub
+14:09:05 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:09:05 review disk: 57813 MB free, checkout budget 44
+14:09:05 budget pace: 0 calls/min, 42 min to reset, slots allowed 16
+14:09:20 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:09:20 review disk: 57813 MB free, checkout budget 44
+14:09:20 budget pace: 0 calls/min, 42 min to reset, slots allowed 16
+14:09:36 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:09:36 review disk: 57813 MB free, checkout budget 44
+14:09:36 budget pace: 0 calls/min, 42 min to reset, slots allowed 16
+14:09:51 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:09:51 review disk: 57813 MB free, checkout budget 44
+14:09:51 budget pace: 0 calls/min, 41 min to reset, slots allowed 16
+14:09:59 pending: previous rejection reasons unavailable
+taken batches: list/1797682989 (0 batches, 0 files)
+14:10:06 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:10:06 review disk: 57813 MB free, checkout budget 44
+14:10:06 budget pace: 0 calls/min, 41 min to reset, slots allowed 16
+14:10:21 budget (GITHUB_TOKEN, limit 5000): core 4929, graphql 4987, queue 0, busy 0/44
+14:10:21 review disk: 57813 MB free, checkout budget 44
+14:10:21 budget pace: 0 calls/min, 41 min to reset, slots allowed 16
